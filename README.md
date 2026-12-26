@@ -1,7 +1,8 @@
 # Physics-structured learning against a reactive jammer
 
 Code for the paper "Physics-Structured Learning Against a Reactive Jammer in
-Mobile Multi-Pair MIMO Networks" (under review), from TND Lab.
+Mobile Multi-Pair MIMO Networks," under review at the *IEEE Transactions on
+Information Forensics and Security* (TIFS), from TND Lab.
 
 **Authors:** Yosefine Triwidyastuti<sup>1</sup>, Tri Nhu Do<sup>1</sup>,
 François Leduc-Primeau<sup>1</sup>, and Georges Kaddoum<sup>2</sup>
