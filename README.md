@@ -3,6 +3,14 @@
 Code for the paper "Physics-Structured Learning Against a Reactive Jammer in
 Mobile Multi-Pair MIMO Networks" (under review), from TND Lab.
 
+**Authors:** Yosefine Triwidyastuti<sup>1</sup>, Tri Nhu Do<sup>1</sup>,
+François Leduc-Primeau<sup>1</sup>, and Georges Kaddoum<sup>2</sup>
+
+<sup>1</sup> Department of Electrical Engineering, Polytechnique Montréal,
+Montreal, QC, Canada  
+<sup>2</sup> Department of Electrical Engineering, École de technologie
+supérieure (ÉTS), Université du Québec, Montreal, QC, Canada
+
 A Hub assigns orthogonal frequency bands to several mobile transmitter-receiver
 pairs. A reactive jammer overhears the transmissions, picks the pair it hears
 loudest, and jams that pair's band. The Hub knows the legitimate channels but
